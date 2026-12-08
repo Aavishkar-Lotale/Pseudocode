@@ -9,7 +9,7 @@ Size = 0
 bol = True
 while bol == True:
     id = input("Please enter account ID: ")
-    if id >= Size:
+    if id >= Size and id < 0:
         bol =False
     else:
         bol = True
