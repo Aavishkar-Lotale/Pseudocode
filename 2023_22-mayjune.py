@@ -14,14 +14,14 @@ while bol == True:
     else:
         bol = True
 
-bol1 = True
-while bol1 == True:
+bol = True
+while bol == True:
     Name = input("Please enter account name: ")
     Password = input("Please enter account password: ")
     if Name == Account[id,0] and Password == Account[id,1]:
-        bol1 = False
+        bol = False
     else:
-        bol1 = True
+        bol = True
 
 option =input("Choose an option: 1. Check Balance 2. Withdraw 3. Deposit 4. Exit: ")
 
