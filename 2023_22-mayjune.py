@@ -8,7 +8,7 @@ Size = 0
 
 bol = True
 while bol == True:
-    id = input("Please enter account ID: ")
+    id = int(input("Please enter account ID: "))
     if id >= Size and id < 0:
         bol =False
     else:
@@ -23,7 +23,7 @@ while bol == True:
     else:
         bol = True
 
-option =input("Choose an option: 1. Check Balance 2. Withdraw 3. Deposit 4. Exit: ")
+option = int(input("Choose an option: 1. Check Balance 2. Withdraw 3. Deposit 4. Exit: "))
 
 def check_balance(id):
     print("Your balance is: ", AccDetails[id,0])
