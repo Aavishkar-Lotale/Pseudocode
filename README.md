@@ -1,4 +1,4 @@
-#Pseudocode Practice
+# Pseudocode Practice
 
 For IGCSE 0478 syllabus, 
 
