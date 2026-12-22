@@ -49,4 +49,4 @@ if len(highestIndexes) == 1:
 else:
     print("The clubs with the highest score are:")
     for i in highestIndexes:
-        print(f"  {Clubs[i]} with {Points[i]} points.")
+        print(f"{Clubs[i]} with {Points[i]} points.")
