@@ -85,5 +85,5 @@ for i in range(10):
     if hit:
         break
     if i == 9:
-        print(f"You Lose! The 'X' was at position ({my}, {mx}).")
+        print(f"You Lose! The 'X' was at position ({x+1}, {y+1}).")
     print(f"Current move count: {i + 1}")
