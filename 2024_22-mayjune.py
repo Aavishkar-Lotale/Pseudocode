@@ -72,6 +72,12 @@ def printGrid():
                 print(Grid[i][j], end=" ")
         print()  
 
+def printGridWithX():
+    for i in range(5):
+        for j in range(5):
+            print(Grid[i][j], end=" ")
+        print()
+
 placeRandomX()
 printGrid()
 for i in range(10):
@@ -85,5 +91,6 @@ for i in range(10):
     if hit:
         break
     if i == 9:
-        print(f"You Lose! The 'X' was at position ({x+1}, {y+1}).")
+        print("You Lost!")
+        printGridWithX()
     print(f"Current move count: {i + 1}")
