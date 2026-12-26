@@ -89,6 +89,7 @@ for i in range(10):
     if i == 9:
         print("You Lost!")
         printGridWithX()
+        print(f"Current move count: {i + 1}")
         break
     printGrid()
     hit = checkHit()
