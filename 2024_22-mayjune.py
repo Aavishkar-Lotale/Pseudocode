@@ -86,11 +86,12 @@ for i in range(10):
         moveCheck = movement(direction) 
         if moveCheck:
             break 
+    if i == 9:
+        print("You Lost!")
+        printGridWithX()
+        break
     printGrid()
     hit = checkHit()
     if hit:
         break
-    if i == 9:
-        print("You Lost!")
-        printGridWithX()
     print(f"Current move count: {i + 1}")
