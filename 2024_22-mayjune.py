@@ -82,8 +82,8 @@ placeRandomX()
 printGrid()
 for i in range(10):
     while True:
-        direction = input("Enter your move (up, down, left, right): ")
-        moveCheck = movement(direction) 
+        move = input("Enter your move (up, down, left, right): ")
+        moveCheck = movement(move) 
         if moveCheck:
             break 
     if i == 9:
