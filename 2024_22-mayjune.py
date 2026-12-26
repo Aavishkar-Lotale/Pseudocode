@@ -94,5 +94,6 @@ for i in range(10):
     printGrid()
     hit = checkHit()
     if hit:
+        print(f"Current move count: {i + 1}")
         break
     print(f"Current move count: {i + 1}")
